@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новогодние и зимние зарубежные фильмы (84 картины с постерами)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="gradient-bg-shell">
+  <div class="gradient-bg" aria-hidden="true">
+    <div class="base"></div>
+    <div class="treatment"></div>
+    <div class="glow"></div>
+    <div class="particles"></div>
+    <div class="vignette"></div>
+    <div class="noise"></div>
+  </div>
+</div>
+
+<header>
+  <h1>Новогодние и зимние зарубежные фильмы (84 картины)</h1>
+  <p>В каждой карточке — постер и пять кадров из фильма: классика, боевики, триллеры, мелодрамы и 20 редких культовых картин с рейтингом Кинопоиска.</p>
+</header>
+
+<div class="controls">
+  <div class="controls-row">
+    <div class="filters" id="genreFilters">
+      <button class="btn active" data-filter="all">Все жанры</button>
+      <button class="btn" data-filter="Комедия">Комедии</button>
+      <button class="btn" data-filter="Мелодрама">Мелодрамы и драмы</button>
+      <button class="btn" data-filter="Боевик">Боевики</button>
+      <button class="btn" data-filter="Триллер">Триллеры и детективы</button>
+      <button class="btn btn-cult" data-filter="cult">★ Культовое / Редкое</button>
+    </div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Поиск по названию или году...">
+    </div>
+  </div>
+
+  <div class="controls-row">
+    <div class="filters" id="decadeFilters">
+      <button class="btn active" data-decade="all">Все годы</button>
+      <button class="btn" data-decade="pre80">1940–1970-е</button>
+      <button class="btn" data-decade="80s">1980-е</button>
+      <button class="btn" data-decade="90s">1990-е</button>
+      <button class="btn" data-decade="00s">2000-е</button>
+      <button class="btn" data-decade="10s">2010-е</button>
+    </div>
+  </div>
+
+  <div class="controls-row">
+    <div class="sort-box" id="sortFilters" role="group" aria-labelledby="sortLabel">
+      <span class="sort-label" id="sortLabel">Сортировка:</span>
+      <div class="filters">
+        <button type="button" class="btn active" data-sort="default" aria-pressed="true">По умолчанию</button>
+        <button type="button" class="btn" data-sort="kp-desc" aria-pressed="false">КП: сначала выше</button>
+        <button type="button" class="btn" data-sort="kp-asc" aria-pressed="false">КП: сначала ниже</button>
+        <button type="button" class="btn" data-sort="year-asc" aria-pressed="false">Год: сначала старые</button>
+        <button type="button" class="btn" data-sort="year-desc" aria-pressed="false">Год: сначала новее</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="stats" id="statsText" aria-live="polite">Загружаем фильмы…</div>
+<main class="grid" id="moviesGrid"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
